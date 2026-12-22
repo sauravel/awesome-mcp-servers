@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-skmdroid-uistax-free-d3f05ec0",
+  "source": {
+    "issue": 11614,
+    "projectUrl": "https://github.com/skmdroid/uistax-free"
+  },
+  "install": {
+    "commands": [
+      "MCP config:"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "GitHub Copilot",
+    "Cline"
+  ],
+  "license": "MIT"
+}
